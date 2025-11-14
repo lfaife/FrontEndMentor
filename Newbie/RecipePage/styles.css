@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Young Serif', serif;
+    font-size: 16px;
+    line-height: 1.5;
+    background-color: #e48511;
+}
+
+
+.recipe-page {
+    display: flex;
+    justify-content: center;
+    margin: 100px auto;
+    width: 50rem;
+    min-height: 450px;
+    padding: 32px;
+    background-color: white;
+   
+}
+
+.recipe-page  > .manage-img {
+    border: 4px solid pink;
+    width: 100%;
+    height: 100%;
+}
+
+/* make images inside .manage-img fill and crop to the container */
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* crop to cover the container */
+}
+
+.prep {
+    background-color: pink;
+    padding: 32px;
+}
+
+.prep > p {
+    background-color: pink;
+    font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.prep > li {
+    margin-left: 150px;
+}
